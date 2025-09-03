@@ -1,0 +1,53 @@
+2025-09-03T14:23:03.747Z [INFO]: Server running on port 3000
+2025-09-03T14:25:49.774Z [INFO]: Server running on port 3000
+2025-09-03T14:27:07.198Z [INFO]: API Call: POST /create_user
+2025-09-03T14:27:07.200Z [ERROR]: TypeError: Cannot destructure property 'full_name' of 'req.body' as it is undefined.
+    at validateCreateUser (C:\Users\valab\OneDrive\Desktop\user-management\middlewares\validationMiddleware.js:2:11)
+    at Layer.handleRequest (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:295:15
+    at processParams (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:582:12)
+    at next (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:186:3)
+2025-09-03T14:30:22.295Z [INFO]: Server running on port 3000
+2025-09-03T14:30:37.038Z [INFO]: Server running on port 3000
+2025-09-03T14:30:43.392Z [INFO]: API Call: POST /create_user
+2025-09-03T14:30:43.394Z [ERROR]: TypeError: Cannot destructure property 'full_name' of 'req.body' as it is undefined.
+    at validateCreateUser (C:\Users\valab\OneDrive\Desktop\user-management\middlewares\validationMiddleware.js:2:11)
+    at Layer.handleRequest (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:295:15
+    at processParams (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:582:12)
+    at next (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:186:3)
+2025-09-03T14:33:44.504Z [INFO]: API Call: POST /create_user
+2025-09-03T14:33:44.505Z [ERROR]: TypeError: Cannot destructure property 'full_name' of 'req.body' as it is undefined.
+    at validateCreateUser (C:\Users\valab\OneDrive\Desktop\user-management\middlewares\validationMiddleware.js:2:11)
+    at Layer.handleRequest (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:295:15
+    at processParams (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:582:12)
+    at next (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:186:3)
+2025-09-03T14:34:30.740Z [INFO]: API Call: POST /create_user
+2025-09-03T14:34:30.741Z [ERROR]: TypeError: Cannot destructure property 'full_name' of 'req.body' as it is undefined.
+    at validateCreateUser (C:\Users\valab\OneDrive\Desktop\user-management\middlewares\validationMiddleware.js:2:11)
+    at Layer.handleRequest (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:295:15
+    at processParams (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:582:12)
+    at next (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:291:5)
+    at Function.handle (C:\Users\valab\OneDrive\Desktop\user-management\node_modules\router\index.js:186:3)
+2025-09-03T14:34:41.434Z [INFO]: API Call: POST /create_user
